@@ -1,6 +1,6 @@
 # PyTorch Learning
 
-My PyTorch practice as I train to become a machine learning engineer. I follow the [Learn PyTorch for Deep Learning](https://www.learnpytorch.io/) course, rewrite the ideas in my own notebooks, and run small experiments to check that I understand them.
+Neural networks built and tested in PyTorch, with controlled experiments that show why each part matters.
 
 ## Highlight: what ReLU actually does
 
@@ -42,5 +42,5 @@ Everything runs on a CPU.
 
 ## Credits
 
-- The course is by Daniel Bourke. `classification/helper_functions.py` comes from his [pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) repository (MIT License).
+- The notebooks follow the [Learn PyTorch for Deep Learning](https://www.learnpytorch.io/) course by Daniel Bourke. `classification/helper_functions.py` comes from his [pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) repository (MIT License).
 - The ReLU comparison notebook and this README were written with help from Claude.

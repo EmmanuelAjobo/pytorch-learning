@@ -15,19 +15,27 @@ Two networks with the same data, starting weights, 151 parameters and 2,000 epoc
 
 Without a non-linearity, stacked linear layers collapse into one linear layer, so the model can only draw a straight line. The notebook is [03-relu-vs-linear.ipynb](classification/03-relu-vs-linear.ipynb).
 
+## Highlight: a learning rate that fails late
+
+The same linear model and data, trained at two learning rates. At 0.2 the loss is lower for more than 1,900 epochs, then it climbs to NaN.
+
+![Training loss at learning rates 0.01 and 0.2](classification/learning_rate_blowup.png)
+
+The notebook, [01_multiclass.ipynb](classification/01_multiclass.ipynb), also tests whether ReLU helps on four blobs. It makes no real difference there, because straight lines already separate them.
+
 ## What is here
 
 | Folder | Contents |
 | --- | --- |
 | [workflow/practice](workflow/practice) | The PyTorch workflow step by step: training loop, loss curves, saving and loading, device handling, `nn.Linear` |
 | [workflow/capstone](workflow/capstone) | Linear regression built end to end, with its own README |
-| [classification](classification) | Binary classification on two circles, first with linear layers only, then with ReLU, then a controlled comparison |
+| [classification](classification) | Binary classification on two circles, first with linear layers only, then with ReLU, then a controlled comparison. Multi-class classification on four blobs |
 
 ## Progress
 
 - [x] PyTorch workflow
 - [x] Binary classification
-- [ ] Multi-class classification
+- [x] Multi-class classification
 - [ ] Computer vision
 - [ ] Custom datasets
 
@@ -43,4 +51,4 @@ Everything runs on a CPU.
 ## Credits
 
 - The notebooks follow the [Learn PyTorch for Deep Learning](https://www.learnpytorch.io/) course by Daniel Bourke. `classification/helper_functions.py` comes from his [pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) repository (MIT License).
-- The ReLU comparison notebook and this README were written with help from Claude.
+- The ReLU comparison notebook, the multi-class notebook and this README were written with help from Claude.
